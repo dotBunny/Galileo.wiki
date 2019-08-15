@@ -1,4 +1,4 @@
-This article will cover basic usage, if you haven’t installed Galileo yet, you will need to follow the steps outlined in the [Windows]({{site.data.kb.install-windows}}) or [macOS](https://github.com/dotBunny/Galileo/wiki/macOS-Installation) Installation articles.
+This article will cover basic usage, if you haven’t installed Galileo yet, you will need to follow the steps outlined in the [Windows](https://github.com/dotBunny/Galileo/wiki/Windows-Installation) or [macOS](https://github.com/dotBunny/Galileo/wiki/macOS-Installation) Installation articles.
 
 <div class="embed-responsive embed-responsive-16by9">
     <iframe class="vp-resize-frame" src="{{ site.data.embed.getting-started }}" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
