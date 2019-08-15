@@ -25,4 +25,4 @@ During the installation process, you may be prompted for your username/password 
 ![Installation Complet](https://galileo.education/content/img/kb/installation/macos/step7-complete.jpg)
 
 ## Additional Configuration
-Both activation and configuration of default process options can be set via [command line]({{ site.data.kb.command-line }}) options. This is a little trickier on macOS as the executable is buried in the application bundle. This feature is implemented to support IT deployments of Galileo, and typically of no use to the end-user.
+Configuration of default process options can be set via [command line]({{ site.data.kb.command-line }}) options. This is a little trickier on macOS as the executable is buried in the application bundle. This feature is implemented to support IT deployments of Galileo, and typically of no use to the end-user.
